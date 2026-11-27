@@ -1,3 +1,3 @@
 # seduc-html
 bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla bla
-# HTML5
+# HTML5 e JavaScript
